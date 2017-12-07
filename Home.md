@@ -43,3 +43,12 @@
 ## Demarches effectuées
 * Utilisation de l'API du grand Lyon
 * TODO
+
+# Semaine 4 - 07-12-2017
+2 représentations : 
+-la première avec affichage de l'évolution des stations de velo'v + parking et lorsqu'on clique sur une des stations, les informations liées à cette station apparaissent à droite dans une tooltip.
+
+-la seconde dans laquelle on peut faire une sélection manuelle sur la carte (broching à la souris) et cela superpose les informations sur chacune des stations appartenant à la zone. L'objectif est de conseiller l'utilisateur sur quel moyen de transport il devrait choisir selon son lieu d'arrivée.
+
+https://data.rennesmetropole.fr/explore/dataset/etat-des-stations-le-velo-star-en-temps-reel/table/?sort=idstation
+ 
