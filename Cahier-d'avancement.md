@@ -54,3 +54,9 @@ https://data.rennesmetropole.fr/explore/dataset/etat-des-stations-le-velo-star-e
  
 ![](https://img15.hostingpics.net/pics/313317interface1.png)
 ![](https://img15.hostingpics.net/pics/916217interface2.png)
+
+Todo :
+- Creer la carte 
+- Ajouter les stations vélo en temps réel
+- Ajouter les stations parking en temps réel
+- Garder un historique de ces stations (par intervalle à définir) sur 1 semaine
