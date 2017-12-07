@@ -1,1 +1,45 @@
-Welcome to the velovParty-dataviz wiki!
+# Semaine 1 - 16/11 au 23/11
+
+## Actions réalisées
+
+* Mise en place du repository GitHub
+* Choix de la thématique du sujet
+* Remplissage des "Five Design Sheet"
+* Nous partons sur la visualisation de l'affluence des stations Velo'v en soirée dans la ville de Lyon
+
+## "Five Design Sketch"
+
+![](https://i.imgur.com/lalPNAD.jpg)
+![](https://i.imgur.com/lz6haae.jpg)
+![](https://i.imgur.com/ucfv3XG.jpg)
+![](https://i.imgur.com/vvqmVMJ.jpg)
+
+
+# Semaine 2 - 23/11 au 30/11
+
+## Actions réalisées
+
+* Rédaction de l'article présentant notre projet
+* Réflection sur les différents outils que nous allons utiliser
+* Amélioration de notre thématique de projet(Disponible dans l'article)
+
+## Diverses API/Sites/Techno à utiliser
+* API Google Map (Pour récuperer les période d'affluence d'un endroit). L'API Google Map ne nous permet pas cependant d'avoir accès à
+  ces données. Pour ce faire, nous avons découvert la librairie "PopularTimes" qui réalise cela
+  https://github.com/m-wrzr/populartimes
+* API FourthSqaure, pour récuperer les différents bars de Lyon. Nous pensons qu'il est possible de le faire directement via l'API Google,
+  mais dans le doute , nous gardons cela
+* API OpenDataLyon, pour récuperer sur une durée d'une semaine, toutes les donnés liées aux différentes stations Velo'v
+
+# Semaine 3 - 30/11 au 7/12
+
+## Actions réalisées
+
+* Import des données des différentes stations velo'v d'une semaine dite "normale"
+  Semaine allant du 27/11 00H00 au 03/12 22h00
+* Mise en place de la page web en attendant la réalisation finale
+* 
+
+## Demarches effectuées
+* Utilisation de l'API du grand Lyon
+* TODO
