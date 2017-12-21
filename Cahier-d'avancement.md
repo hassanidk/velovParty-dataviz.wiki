@@ -60,3 +60,23 @@ Todo :
 - Ajouter les stations vélo en temps réel
 - Ajouter les stations parking en temps réel
 - Garder un historique de ces stations (par intervalle à définir) sur 1 semaine
+
+# Semaine 5 - 14-12-2017
+
+# Semaine 6 - 21-12-2017
+- Faire le script pour récupérer des données (1 à 7 jours pour toutes les heures) pour la prédiction (Kassim)
+- Ajouter les parkings + visualisation des noms et préparation des données (Tangui)
+- Marqueurs de visualisation + animation (Anthony)
+- Séparer la visualisation en 2, la carte + une fenêtre pour les informations 
+- Outil de sélection multiple (ctrl + clic / souris)
+- Création du graph : historique sur 24h + prédiction sur 24h
+
+Pour l'affichage des données dans le graph : 
+Graphique par rapport à une heure t --> -24h / +24h avec intervalle toutes les heures
+24 heures passées récupérées grâce aux données sauvegardées du script
+24 heures de prévisions par rapport au même jour de la semaine dernière
+format du type : 
+{ id : 42
+   { Mardi 20 0h00 : 50%
+    ....
+   }
