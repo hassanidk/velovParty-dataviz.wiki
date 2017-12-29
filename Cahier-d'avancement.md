@@ -64,12 +64,12 @@ Todo :
 # Semaine 5 - 14-12-2017
 
 # Semaine 6 - 21-12-2017
-- Faire le script pour récupérer des données (1 à 7 jours pour toutes les heures) pour la prédiction (Kassim)
+- Faire le script pour récupérer des données (1 à 7 jours pour toutes les heures) pour la prédiction (Kassim) - Fait 
 - Ajouter les parkings + visualisation des noms et préparation des données (Tangui)
 - Marqueurs de visualisation + animation (Anthony)
-- Séparer la visualisation en 2, la carte + une fenêtre pour les informations 
-- Outil de sélection multiple (ctrl + clic / souris)
-- Création du graph : historique sur 24h + prédiction sur 24h
+- Séparer la visualisation en 2, la carte + une fenêtre pour les informations (Kassim) - Fait
+- Outil de sélection multiple (ctrl + clic / souris) (Kassim) - Fait
+- Création du graph : historique sur 24h + prédiction sur 24h (Anthony)
 
 Pour l'affichage des données dans le graph : 
 Graphique par rapport à une heure t --> -24h / +24h avec intervalle toutes les heures
