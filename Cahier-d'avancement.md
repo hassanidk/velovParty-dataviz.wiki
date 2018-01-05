@@ -80,3 +80,5 @@ format du type :
    { Mardi 20 0h00 : 50%
     ....
    }
+
+Graph de comparaison (en dev) : http://blockbuilder.org/AnthonyBrage/21ec77449fc45a4fbfac0d4bf16094f9
