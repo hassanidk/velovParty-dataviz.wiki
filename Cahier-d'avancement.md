@@ -83,4 +83,4 @@ format du type :
 
 Graph de comparaison (en dev) : http://blockbuilder.org/AnthonyBrage/21ec77449fc45a4fbfac0d4bf16094f9
 
-![](https://imgur.com/a/ooUcq)
+![](https://i.imgur.com/takVhMz.png)
